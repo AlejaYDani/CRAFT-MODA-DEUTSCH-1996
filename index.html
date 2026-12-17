@@ -3,41 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Craft Moda Deutsch 1996 | B2B Minimalist Fashion</title>
-  <meta name="description" content="Craft Moda Deutsch 1996 - Plataforma B2B de moda minimalista, joyería, relojería y ropa deportiva con estándar alemán desde Medellín." />
+  <title>Craft Moda Deutsch 1996 | B2B</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; background: #FFFFFF; color: #000000; line-height: 1.4; }
+    body { font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif; background: #FFFFFF; color: #000000; }
     header { border-bottom: 2px solid #000000; padding: 16px; position: sticky; top: 0; background: #FFFFFF; z-index: 10; }
-    .brand { font-size: 16px; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .brand { font-size: 16px; font-weight: 900; letter-spacing: 1px; margin-bottom: 10px; }
     .controls { display: flex; gap: 8px; flex-wrap: wrap; }
-    select, button { background: #FFFFFF; color: #000000; border: 2px solid #000000; padding: 8px 12px; font-size: 12px; font-weight: 700; cursor: pointer; text-transform: uppercase; }
+    select, button { background: #FFFFFF; color: #000000; border: 2px solid #000000; padding: 10px 14px; font-size: 12px; font-weight: 700; cursor: pointer; text-transform: uppercase; }
     button.primary { background: #000000; color: #FFFFFF; }
     .hero { padding: 24px 16px; border-bottom: 2px solid #000000; }
-    .tag { display: inline-block; border: 1px solid #000000; padding: 6px 10px; font-size: 11px; font-weight: 700; letter-spacing: 1px; margin-bottom: 14px; }
-    h1 { font-size: 26px; font-weight: 900; line-height: 1.15; margin-bottom: 12px; }
-    .hero p { font-size: 14px; margin-bottom: 14px; }
-    .tiers { font-size: 12px; font-weight: 800; border-top: 1px solid #000000; padding-top: 10px; }
-    .filters { padding: 14px 16px; display: flex; gap: 6px; overflow-x: auto; border-bottom: 1px solid #000000; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; padding: 16px; }
+    h1 { font-size: 24px; font-weight: 900; margin-bottom: 10px; }
+    .tiers { font-size: 12px; font-weight: 800; border-top: 1px solid #000000; padding-top: 10px; margin-top: 10px; }
+    .filters { padding: 12px 16px; display: flex; gap: 6px; overflow-x: auto; border-bottom: 1px solid #000000; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; padding: 16px; }
     .card { border: 2px solid #000000; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; }
-    .cat { font-size: 10px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 4px; }
+    .cat { font-size: 10px; font-weight: 800; margin-bottom: 4px; }
     .title { font-size: 16px; font-weight: 800; margin-bottom: 6px; }
     .spec { font-size: 12px; margin-bottom: 12px; }
     .price { font-size: 16px; font-weight: 900; margin-bottom: 10px; }
     .buy-row { display: flex; gap: 6px; }
-    input[type="number"], input[type="text"], input[type="password"] { border: 2px solid #000000; padding: 8px; font-size: 13px; background: #FFFFFF; color: #000000; width: 100%; }
+    input { border: 2px solid #000000; padding: 10px; font-size: 14px; background: #FFFFFF; color: #000000; width: 100%; }
     .buy-row input { width: 70px; text-align: center; font-weight: 700; }
-    .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.75); z-index: 50; padding: 16px; overflow-y: auto; }
-    .modal-box { background: #FFFFFF; border: 2px solid #000000; max-width: 500px; margin: 20px auto; padding: 20px; }
+    .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.85); z-index: 50; padding: 16px; overflow-y: auto; }
+    .modal-box { background: #FFFFFF; border: 2px solid #000000; max-width: 480px; margin: 20px auto; padding: 20px; }
     .modal-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #000000; padding-bottom: 10px; margin-bottom: 14px; }
-    .item-row { border-bottom: 1px solid #000000; padding: 8px 0; font-size: 13px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .item-row { border-bottom: 1px solid #000000; padding: 8px 0; font-size: 13px; display: flex; justify-content: space-between; align-items: center; }
     .admin-form { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
     footer { border-top: 2px solid #000000; padding: 20px 16px; font-size: 12px; text-align: center; }
   </style>
 </head>
 <body>
-
 <header>
   <div class="brand">CRAFT MODA DEUTSCH 1996</div>
   <div class="controls">
@@ -50,14 +46,11 @@
     <button onclick="openAdmin()">ADMIN</button>
   </div>
 </header>
-
 <section class="hero">
-  <div class="tag">OFICIO Y MAESTRÍA DE LA MODA ALEMANA • B2B AUTÓNOMO</div>
   <h1>COLECCIÓN MAYORISTA MINIMALISTA</h1>
-  <p>Sastrería europea, joyería escultórica, relojería de precisión y línea deportiva funcional. Operación 100% automatizada sin intermediarios desde Medellín y el Eje Cafetero hacia Europa y el mundo.</p>
-  <div class="tiers">ESCALA MAYORISTA AUTOMÁTICA: 10+ uds (-10%) • 25+ uds (-18%) • 50+ uds (-25%)</div>
+  <p>Oficio y maestría de la moda alemana. Sastrería, joyería, relojería y línea deportiva funcional desde Medellín y el Eje Cafetero hacia el mundo.</p>
+  <div class="tiers">ESCALA MAYORISTA: 10+ uds (-10%) • 25+ uds (-18%) • 50+ uds (-25%)</div>
 </section>
-
 <div class="filters">
   <button class="primary" onclick="filterCat('TODO', this)">TODO</button>
   <button onclick="filterCat('SASTRERÍA', this)">SASTRERÍA</button>
@@ -65,133 +58,129 @@
   <button onclick="filterCat('RELOJERÍA', this)">RELOJERÍA</button>
   <button onclick="filterCat('DEPORTIVA', this)">DEPORTIVA</button>
 </div>
-
 <main class="grid" id="catalog"></main>
-
-<footer>
-  <strong>CRAFT MODA DEUTSCH 1996</strong> • MEDELLÍN / EJE CAFETERO • ESTÁNDAR ALEMÁN B2B
-</footer>
-
-<!-- MODAL ORDEN B2B -->
+<footer><strong>CRAFT MODA DEUTSCH 1996</strong> • ESTÁNDAR ALEMÁN B2B</footer>
 <div class="modal" id="cart-modal">
   <div class="modal-box">
-    <div class="modal-head">
-      <strong>ORDEN MAYORISTA B2B</strong>
-      <button onclick="closeModals()">X</button>
-    </div>
+    <div class="modal-head"><strong>ORDEN B2B</strong><button onclick="closeModals()">X</button></div>
     <div id="cart-items"></div>
-    <div id="cart-summary" style="margin: 14px 0; font-size: 13px; font-weight: 700;"></div>
+    <div id="cart-summary" style="margin:12px 0;font-size:13px;font-weight:700;"></div>
     <input type="text" id="client-name" placeholder="Empresa / Comprador B2B" style="margin-bottom:8px;" />
-    <button class="primary" style="width:100%;" onclick="generateReceipt()">GENERAR RECIBO B2B</button>
-    <pre id="receipt-box" style="margin-top:12px; font-size:11px; white-space:pre-wrap; border:1px solid #000; padding:10px; display:none;"></pre>
+    <button class="primary" style="width:100%;" onclick="generateReceipt()">GENERAR RECIBO</button>
+    <pre id="receipt-box" style="margin-top:12px;font-size:11px;white-space:pre-wrap;border:1px solid #000;padding:10px;display:none;"></pre>
   </div>
 </div>
-
-<!-- MODAL ADMIN -->
 <div class="modal" id="admin-modal">
   <div class="modal-box">
-    <div class="modal-head">
-      <strong>PANEL PROPIETARIO • CMD 1996</strong>
-      <button onclick="closeModals()">X</button>
-    </div>
+    <div class="modal-head"><strong>ADMIN • CMD 1996</strong><button onclick="closeModals()">X</button></div>
     <div id="admin-login">
-      <p style="font-size:12px; margin-bottom:8px;">Ingrese PIN de administrador:</p>
-      <input type="password" id="pin-input" placeholder="PIN" style="margin-bottom:8px;" />
+      <input type="password" id="pin-input" inputmode="numeric" placeholder="PIN (1996)" style="margin-bottom:8px;" />
       <button class="primary" style="width:100%;" onclick="checkPin()">INGRESAR</button>
     </div>
     <div id="admin-panel" style="display:none;">
-      <p style="font-size:12px; font-weight:800; margin-bottom:8px;">AGREGAR NUEVO PRODUCTO</p>
       <div class="admin-form">
-        <input type="text" id="p-name" placeholder="Nombre de la referencia" />
+        <input type="text" id="p-name" placeholder="Nombre del producto" />
         <select id="p-cat">
           <option value="SASTRERÍA">SASTRERÍA</option>
           <option value="JOYERÍA">JOYERÍA</option>
           <option value="RELOJERÍA">RELOJERÍA</option>
           <option value="DEPORTIVA">DEPORTIVA</option>
         </select>
-        <input type="text" id="p-spec" placeholder="Ficha técnica (Material, gramaje, tallas)" />
-        <input type="number" id="p-price" placeholder="Precio unitario en COP (ej: 180000)" />
-        <button class="primary" onclick="addProduct()">GUARDAR EN CATÁLOGO</button>
+        <input type="text" id="p-spec" placeholder="Ficha técnica (Material, tallas)" />
+        <input type="number" id="p-price" placeholder="Precio COP (ej: 180000)" />
+        <button class="primary" onclick="addProduct()">GUARDAR PRODUCTO</button>
       </div>
-      <p style="font-size:12px; font-weight:800; margin-bottom:6px;">INVENTARIO ACTIVO</p>
       <div id="admin-list"></div>
     </div>
   </div>
 </div>
-
 <script>
   const ADMIN_PIN = "1996";
   const RATES = { COP: 1, EUR: 0.00022, USD: 0.00024 };
   const SYMBOLS = { COP: "$", EUR: "€", USD: "$" };
   const DEFAULT_PRODUCTS = [
-    { id: 1, cat: "SASTRERÍA", name: "Gabardina Estructural Bauhaus", spec: "Algodón pesado 340g • Negro puro • Tallas S-XL", priceCOP: 320000 },
-    { id: 2, cat: "SASTRERÍA", name: "Camisa Arquitectónica Popelina", spec: "100% Algodón peinado 180g • Corte recto", priceCOP: 145000 },
-    { id: 3, cat: "JOYERÍA", name: "Anillo Sello Monolito 925", spec: "Plata ley 925 cepillada • Acabado mate", priceCOP: 210000 },
-    { id: 4, cat: "RELOJERÍA", name: "Cronógrafo Minimalista Múnich", spec: "Acero quirúrgico 316L • Cristal zafiro • Cuarzo suizo", priceCOP: 580000 },
-    { id: 5, cat: "DEPORTIVA", name: "Conjunto Técnico Compresión 96", spec: "Poliamida reciclada alta densidad • Secado rápido", priceCOP: 190000 }
+    { id: 1, cat: "SASTRERÍA", name: "Gabardina Bauhaus", spec: "Algodón 340g • Negro puro • S-XL", priceCOP: 320000 },
+    { id: 2, cat: "SASTRERÍA", name: "Camisa Popelina", spec: "100% Algodón 180g • Corte recto", priceCOP: 145000 },
+    { id: 3, cat: "JOYERÍA", name: "Anillo Monolito 925", spec: "Plata ley 925 cepillada", priceCOP: 210000 },
+    { id: 4, cat: "RELOJERÍA", name: "Cronógrafo Múnich", spec: "Acero 316L • Cristal zafiro", priceCOP: 580000 },
+    { id: 5, cat: "DEPORTIVA", name: "Conjunto Compresión 96", spec: "Poliamida reciclada • Secado rápido", priceCOP: 190000 }
   ];
-
   let products = JSON.parse(localStorage.getItem("cmd_products")) || DEFAULT_PRODUCTS;
   let cart = JSON.parse(localStorage.getItem("cmd_cart")) || [];
-  let currentFilter = "TODO";
-  let isAdmin = false;
-
-  function formatMoney(cop) {
-    const curr = document.getElementById("currency").value;
-    const val = cop * RATES[curr];
-    return curr === "COP"
-      ? `${SYMBOLS[curr]}${Math.round(val).toLocaleString("es-CO")} COP`
-      : `${SYMBOLS[curr]}${val.toFixed(2)} ${curr}`;
+  let currentFilter = "TODO", isAdmin = false;
+  function formatMoney(c) {
+    const u = document.getElementById("currency").value, v = c * RATES[u];
+    return u === "COP" ? `$${Math.round(v).toLocaleString("es-CO")} COP` : `${SYMBOLS[u]}${v.toFixed(2)} ${u}`;
   }
-
-  function filterCat(cat, btn) {
-    currentFilter = cat;
-    document.querySelectorAll(".filters button").forEach(b => b.classList.remove("primary"));
-    btn.classList.add("primary");
+  function filterCat(c, b) {
+    currentFilter = c;
+    document.querySelectorAll(".filters button").forEach(x => x.classList.remove("primary"));
+    b.classList.add("primary");
     render();
   }
-
   function render() {
-    const list = currentFilter === "TODO" ? products : products.filter(p => p.cat === currentFilter);
-    document.getElementById("catalog").innerHTML = list.map(p => `
-      <div class="card">
-        <div>
-          <div class="cat">${p.cat}</div>
-          <div class="title">${p.name}</div>
-          <div class="spec">${p.spec}</div>
-        </div>
-        <div>
-          <div class="price">${formatMoney(p.priceCOP)} / ud</div>
-          <div class="buy-row">
-            <input type="number" id="qty-${p.id}" value="10" min="1" />
-            <button class="primary" style="flex:1;" onclick="addToCart(${p.id})">AÑADIR</button>
-          </div>
-        </div>
-      </div>
-    `).join("");
-    updateCartBadge();
+    const l = currentFilter === "TODO" ? products : products.filter(p => p.cat === currentFilter);
+    document.getElementById("catalog").innerHTML = l.map(p => `<div class="card"><div><div class="cat">${p.cat}</div><div class="title">${p.name}</div><div class="spec">${p.spec}</div></div><div><div class="price">${formatMoney(p.priceCOP)} / ud</div><div class="buy-row"><input type="number" id="qty-${p.id}" value="10" min="1"><button class="primary" style="flex:1" onclick="addToCart(${p.id})">AÑADIR</button></div></div></div>`).join("");
+    document.getElementById("cart-count").innerText = cart.reduce((s, i) => s + i.qty, 0);
   }
-
   function addToCart(id) {
-    const qty = parseInt(document.getElementById(`qty-${id}`).value) || 1;
-    const existing = cart.find(i => i.id === id);
-    if (existing) existing.qty += qty;
-    else cart.push({ id, qty });
+    const q = parseInt(document.getElementById(`qty-${id}`).value) || 1;
+    const e = cart.find(i => i.id === id);
+    e ? e.qty += q : cart.push({ id, qty: q });
     localStorage.setItem("cmd_cart", JSON.stringify(cart));
-    updateCartBadge();
+    render();
   }
-
-  function updateCartBadge() {
-    const totalQty = cart.reduce((s, i) => s + i.qty, 0);
-    document.getElementById("cart-count").innerText = totalQty;
-  }
-
-  function getDiscount(qty) {
-    if (qty >= 50) return 0.25;
-    if (qty >= 25) return 0.18;
-    if (qty >= 10) return 0.10;
-    return 0;
-  }
-
+  function getDisc(q) { return q >= 50 ? 0.25 : q >= 25 ? 0.18 : q >= 10 ? 0.10 : 0; }
   function openCart() {
-  
+    const d = document.getElementById("cart-items"), s = document.getElementById("cart-summary");
+    document.getElementById("receipt-box").style.display = "none";
+    if (!cart.length) { d.innerHTML = "Orden vacía."; s.innerHTML = ""; }
+    else {
+      let tq = 0, sub = 0;
+      d.innerHTML = cart.map((it, i) => {
+        const p = products.find(x => x.id === it.id);
+        if (!p) return "";
+        tq += it.qty; sub += p.priceCOP * it.qty;
+        return `<div class="item-row"><span>${p.name} x${it.qty}</span><button onclick="removeCart(${i})">QUITAR</button></div>`;
+      }).join("");
+      const disc = getDisc(tq);
+      s.innerHTML = `Uds: ${tq} • Desc: ${Math.round(disc*100)}%<br>TOTAL: ${formatMoney(sub * (1 - disc))}`;
+    }
+    document.getElementById("cart-modal").style.display = "block";
+  }
+  function removeCart(i) { cart.splice(i, 1); localStorage.setItem("cmd_cart", JSON.stringify(cart)); render(); openCart(); }
+  function generateReceipt() {
+    if (!cart.length) return;
+    const c = document.getElementById("client-name").value.trim() || "CLIENTE B2B";
+    let tq = 0, sub = 0;
+    const lines = cart.map(it => { const p = products.find(x => x.id === it.id); tq += it.qty; sub += p.priceCOP * it.qty; return `- ${p.name} x${it.qty}: ${formatMoney(p.priceCOP * it.qty)}`; });
+    const disc = getDisc(tq), b = document.getElementById("receipt-box");
+    b.style.display = "block";
+    b.innerText = `RECIBO B2B • CRAFT MODA DEUTSCH 1996\nCLIENTE: ${c}\n${lines.join("\n")}\nTOTAL UDS: ${tq} (-${Math.round(disc*100)}%)\nTOTAL: ${formatMoney(sub * (1 - disc))}`;
+  }
+  function openAdmin() {
+    document.getElementById("admin-modal").style.display = "block";
+    if (isAdmin) { document.getElementById("admin-login").style.display = "none"; document.getElementById("admin-panel").style.display = "block"; renderAdmin(); }
+  }
+  function checkPin() {
+    if (document.getElementById("pin-input").value.trim() === ADMIN_PIN) { isAdmin = true; openAdmin(); }
+    else alert("PIN incorrecto");
+  }
+  function addProduct() {
+    const n = document.getElementById("p-name").value.trim(), c = document.getElementById("p-cat").value, s = document.getElementById("p-spec").value.trim(), p = parseFloat(document.getElementById("p-price").value);
+    if (!n || !s || !p) return alert("Complete todos los campos");
+    products.push({ id: Date.now(), cat: c, name: n, spec: s, priceCOP: p });
+    localStorage.setItem("cmd_products", JSON.stringify(products));
+    document.getElementById("p-name").value = ""; document.getElementById("p-spec").value = ""; document.getElementById("p-price").value = "";
+    render(); renderAdmin();
+  }
+  function deleteProduct(id) { products = products.filter(p => p.id !== id); localStorage.setItem("cmd_products", JSON.stringify(products)); render(); renderAdmin(); }
+  function renderAdmin() {
+    document.getElementById("admin-list").innerHTML = products.map(p => `<div class="item-row"><span>${p.name} (${formatMoney(p.priceCOP)})</span><button onclick="deleteProduct(${p.id})">BORRAR</button></div>`).join("");
+  }
+  function closeModals() { document.querySelectorAll(".modal").forEach(m => m.style.display = "none"); }
+  if (window.location.hash === "#admin") openAdmin();
+  render();
+</script>
+</body>
+</html>
