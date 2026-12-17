@@ -3,88 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CRAFT MODA DEUTSCH 1996 | B2B Autonomous Platform</title>
+  <title>Craft Moda Deutsch 1996 | B2B Minimalist Fashion</title>
+  <meta name="description" content="Craft Moda Deutsch 1996 - Plataforma B2B de moda minimalista, joyería, relojería y ropa deportiva con estándar alemán desde Medellín." />
   <style>
-    :root {
-      --bg: #FFFFFF;
-      --fg: #000000;
-      --border: #000000;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
-    body { background: var(--bg); color: var(--fg); line-height: 1.4; }
-    
-    header {
-      position: sticky; top: 0; z-index: 100;
-      background: #FFFFFF; border-bottom: 1.5px solid #000000;
-      padding: 14px 20px; display: flex; flex-wrap: wrap;
-      justify-content: space-between; align-items: center; gap: 10px;
-    }
-    .brand { font-weight: 900; letter-spacing: 2px; font-size: 1.05rem; text-transform: uppercase; }
-    .controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-    select, button, input {
-      background: #FFFFFF; color: #000000; border: 1.5px solid #000000;
-      padding: 7px 12px; font-size: 0.85rem; font-weight: 700; cursor: pointer;
-    }
-    button:hover { background: #000000; color: #FFFFFF; }
-    .btn-solid { background: #000000; color: #FFFFFF; }
-    .btn-solid:hover { background: #FFFFFF; color: #000000; }
-
-    .hero {
-      border-bottom: 1.5px solid #000000;
-      padding: 48px 20px; display: flex; flex-direction: column; gap: 14px;
-    }
-    .hero-tag { font-size: 0.75rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; border: 1px solid #000; width: fit-content; padding: 3px 8px; }
-    .hero h1 { font-size: 2rem; font-weight: 900; letter-spacing: -0.5px; max-width: 700px; text-transform: uppercase; }
-    .hero p { max-width: 620px; font-size: 0.95rem; }
-    .discount-bar { font-size: 0.8rem; font-weight: 700; padding-top: 8px; }
-
-    main { padding: 24px 0 60px 0; }
-    .row-section { margin-bottom: 34px; }
-    .row-title {
-      font-size: 1rem; font-weight: 900; letter-spacing: 1.5px;
-      text-transform: uppercase; padding: 0 20px 12px 20px;
-    }
-    .carousel {
-      display: flex; gap: 14px; overflow-x: auto;
-      padding: 0 20px 12px 20px; scroll-snap-type: x mandatory;
-    }
-    .carousel::-webkit-scrollbar { height: 6px; }
-    .carousel::-webkit-scrollbar-thumb { background: #000000; }
-    .card {
-      flex: 0 0 250px; scroll-snap-align: start;
-      border: 1.5px solid #000000; background: #FFFFFF;
-      display: flex; flex-direction: column; justify-content: space-between;
-    }
-    .card-visual {
-      height: 150px; border-bottom: 1.5px solid #000000;
-      display: flex; align-items: center; justify-content: center;
-      font-weight: 900; font-size: 0.85rem; letter-spacing: 2px;
-      text-transform: uppercase; text-align: center; padding: 12px;
-    }
-    .card-visual.inverted { background: #000000; color: #FFFFFF; }
-    .card-body { padding: 14px; display: flex; flex-direction: column; gap: 8px; }
-    .card-sku { font-size: 0.7rem; font-weight: 700; letter-spacing: 1px; }
-    .card-name { font-size: 0.95rem; font-weight: 800; }
-    .card-price { font-size: 1rem; font-weight: 900; }
-    .card-actions { display: flex; gap: 6px; margin-top: 6px; }
-    .card-actions input { width: 65px; text-align: center; }
-    .card-actions button { flex: 1; }
-
-    .modal {
-      display: none; position: fixed; inset: 0; background: rgba(255,255,255,0.96);
-      z-index: 200; padding: 20px; overflow-y: auto;
-    }
-    .modal.active { display: block; }
-    .modal-box {
-      max-width: 680px; margin: 20px auto; border: 2px solid #000000;
-      background: #FFFFFF; padding: 24px;
-    }
-    .modal-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #000; padding-bottom: 12px; margin-bottom: 16px; }
-    table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.85rem; }
-    th, td { border: 1px solid #000000; padding: 8px; text-align: left; }
-    .receipt { border: 1.5px dashed #000000; padding: 16px; margin-top: 16px; background: #FFFFFF; }
-    .admin-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
-    @media (max-width: 600px) { .admin-grid { grid-template-columns: 1fr; } .hero h1 { font-size: 1.5rem; } }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; background: #FFFFFF; color: #000000; line-height: 1.4; }
+    header { border-bottom: 2px solid #000000; padding: 16px; position: sticky; top: 0; background: #FFFFFF; z-index: 10; }
+    .brand { font-size: 16px; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 12px; }
+    .controls { display: flex; gap: 8px; flex-wrap: wrap; }
+    select, button { background: #FFFFFF; color: #000000; border: 2px solid #000000; padding: 8px 12px; font-size: 12px; font-weight: 700; cursor: pointer; text-transform: uppercase; }
+    button.primary { background: #000000; color: #FFFFFF; }
+    .hero { padding: 24px 16px; border-bottom: 2px solid #000000; }
+    .tag { display: inline-block; border: 1px solid #000000; padding: 6px 10px; font-size: 11px; font-weight: 700; letter-spacing: 1px; margin-bottom: 14px; }
+    h1 { font-size: 26px; font-weight: 900; line-height: 1.15; margin-bottom: 12px; }
+    .hero p { font-size: 14px; margin-bottom: 14px; }
+    .tiers { font-size: 12px; font-weight: 800; border-top: 1px solid #000000; padding-top: 10px; }
+    .filters { padding: 14px 16px; display: flex; gap: 6px; overflow-x: auto; border-bottom: 1px solid #000000; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; padding: 16px; }
+    .card { border: 2px solid #000000; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; }
+    .cat { font-size: 10px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 4px; }
+    .title { font-size: 16px; font-weight: 800; margin-bottom: 6px; }
+    .spec { font-size: 12px; margin-bottom: 12px; }
+    .price { font-size: 16px; font-weight: 900; margin-bottom: 10px; }
+    .buy-row { display: flex; gap: 6px; }
+    input[type="number"], input[type="text"], input[type="password"] { border: 2px solid #000000; padding: 8px; font-size: 13px; background: #FFFFFF; color: #000000; width: 100%; }
+    .buy-row input { width: 70px; text-align: center; font-weight: 700; }
+    .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.75); z-index: 50; padding: 16px; overflow-y: auto; }
+    .modal-box { background: #FFFFFF; border: 2px solid #000000; max-width: 500px; margin: 20px auto; padding: 20px; }
+    .modal-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #000000; padding-bottom: 10px; margin-bottom: 14px; }
+    .item-row { border-bottom: 1px solid #000000; padding: 8px 0; font-size: 13px; display: flex; justify-content: space-between; gap: 8px; }
+    .admin-form { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+    footer { border-top: 2px solid #000000; padding: 20px 16px; font-size: 12px; text-align: center; }
   </style>
 </head>
 <body>
@@ -92,112 +41,156 @@
 <header>
   <div class="brand">CRAFT MODA DEUTSCH 1996</div>
   <div class="controls">
-    <select id="currencySelect" onchange="renderCatalog()">
+    <select id="currency" onchange="render()">
       <option value="COP">COP ($)</option>
       <option value="EUR">EUR (€)</option>
       <option value="USD">USD ($)</option>
     </select>
-    <button onclick="openCart()">ORDEN B2B (<span id="cartCount">0</span>)</button>
+    <button onclick="openCart()">ORDEN B2B (<span id="cart-count">0</span>)</button>
     <button onclick="openAdmin()">ADMIN</button>
   </div>
 </header>
 
 <section class="hero">
-  <div class="hero-tag">OFICIO Y MAESTRÍA DE LA MODA ALEMANA • B2B AUTÓNOMO</div>
-  <h1>Colección Mayorista Minimalista</h1>
+  <div class="tag">OFICIO Y MAESTRÍA DE LA MODA ALEMANA • B2B AUTÓNOMO</div>
+  <h1>COLECCIÓN MAYORISTA MINIMALISTA</h1>
   <p>Sastrería europea, joyería escultórica, relojería de precisión y línea deportiva funcional. Operación 100% automatizada sin intermediarios desde Medellín y el Eje Cafetero hacia Europa y el mundo.</p>
-  <div class="discount-bar">ESCALA MAYORISTA AUTOMÁTICA: 10+ uds (-10%) • 25+ uds (-18%) • 50+ uds (-25%)</div>
+  <div class="tiers">ESCALA MAYORISTA AUTOMÁTICA: 10+ uds (-10%) • 25+ uds (-18%) • 50+ uds (-25%)</div>
 </section>
 
-<main id="catalogContainer"></main>
+<div class="filters">
+  <button class="primary" onclick="filterCat('TODO', this)">TODO</button>
+  <button onclick="filterCat('SASTRERÍA', this)">SASTRERÍA</button>
+  <button onclick="filterCat('JOYERÍA', this)">JOYERÍA</button>
+  <button onclick="filterCat('RELOJERÍA', this)">RELOJERÍA</button>
+  <button onclick="filterCat('DEPORTIVA', this)">DEPORTIVA</button>
+</div>
 
-<div id="cartModal" class="modal">
+<main class="grid" id="catalog"></main>
+
+<footer>
+  <strong>CRAFT MODA DEUTSCH 1996</strong> • MEDELLÍN / EJE CAFETERO • ESTÁNDAR ALEMÁN B2B
+</footer>
+
+<!-- MODAL ORDEN B2B -->
+<div class="modal" id="cart-modal">
   <div class="modal-box">
-    <div class="modal-header">
-      <h2>ORDEN MAYORISTA B2B</h2>
-      <button onclick="closeModals()">CERRAR [X]</button>
+    <div class="modal-head">
+      <strong>ORDEN MAYORISTA B2B</strong>
+      <button onclick="closeModals()">X</button>
     </div>
-    <div id="cartContent"></div>
-    <div style="margin-top:14px; display:flex; flex-direction:column; gap:8px;">
-      <input type="text" id="clientName" placeholder="Nombre Empresa / Comprador B2B" />
-      <input type="text" id="clientCity" placeholder="Ciudad / País de Destino (Ej: Medellín, Berlín...)" />
-      <button class="btn-solid" onclick="generateOrder()">GENERAR ORDEN Y COMPROBANTE AUTOMÁTICO</button>
-    </div>
-    <div id="receiptArea"></div>
+    <div id="cart-items"></div>
+    <div id="cart-summary" style="margin: 14px 0; font-size: 13px; font-weight: 700;"></div>
+    <input type="text" id="client-name" placeholder="Empresa / Comprador B2B" style="margin-bottom:8px;" />
+    <button class="primary" style="width:100%;" onclick="generateReceipt()">GENERAR RECIBO B2B</button>
+    <pre id="receipt-box" style="margin-top:12px; font-size:11px; white-space:pre-wrap; border:1px solid #000; padding:10px; display:none;"></pre>
   </div>
 </div>
 
-<div id="adminModal" class="modal">
+<!-- MODAL ADMIN -->
+<div class="modal" id="admin-modal">
   <div class="modal-box">
-    <div class="modal-header">
-      <h2>PANEL PROPIETARIO • CMD 1996</h2>
-      <button onclick="closeModals()">CERRAR [X]</button>
+    <div class="modal-head">
+      <strong>PANEL PROPIETARIO • CMD 1996</strong>
+      <button onclick="closeModals()">X</button>
     </div>
-    <div id="adminLogin">
-      <p style="margin-bottom:10px; font-weight:700;">Ingrese PIN de acceso:</p>
-      <div style="display:flex; gap:8px;">
-        <input type="password" id="pinInput" placeholder="PIN" />
-        <button class="btn-solid" onclick="checkPin()">ENTRAR</button>
-      </div>
+    <div id="admin-login">
+      <p style="font-size:12px; margin-bottom:8px;">Ingrese PIN de administrador:</p>
+      <input type="password" id="pin-input" placeholder="PIN" style="margin-bottom:8px;" />
+      <button class="primary" style="width:100%;" onclick="checkPin()">INGRESAR</button>
     </div>
-    <div id="adminPanel" style="display:none;">
-      <h3 style="margin-bottom:10px;">AGREGAR NUEVO PRODUCTO AL CATÁLOGO</h3>
-      <div class="admin-grid">
-        <input type="text" id="newSku" placeholder="SKU (Ej: CMD-JOY-04)" />
-        <input type="text" id="newName" placeholder="Nombre del Producto" />
-        <select id="newCat">
-          <option value="MODA Y SASTRERÍA">MODA Y SASTRERÍA</option>
-          <option value="JOYERÍA MINIMALISTA">JOYERÍA MINIMALISTA</option>
+    <div id="admin-panel" style="display:none;">
+      <p style="font-size:12px; font-weight:800; margin-bottom:8px;">AGREGAR NUEVO PRODUCTO</p>
+      <div class="admin-form">
+        <input type="text" id="p-name" placeholder="Nombre de la referencia" />
+        <select id="p-cat">
+          <option value="SASTRERÍA">SASTRERÍA</option>
+          <option value="JOYERÍA">JOYERÍA</option>
           <option value="RELOJERÍA">RELOJERÍA</option>
-          <option value="LÍNEA DEPORTIVA">LÍNEA DEPORTIVA</option>
+          <option value="DEPORTIVA">DEPORTIVA</option>
         </select>
-        <input type="number" id="newPrice" placeholder="Precio Base USD (Ej: 45)" />
+        <input type="text" id="p-spec" placeholder="Ficha técnica (Material, gramaje, tallas)" />
+        <input type="number" id="p-price" placeholder="Precio unitario en COP (ej: 180000)" />
+        <button class="primary" onclick="addProduct()">GUARDAR EN CATÁLOGO</button>
       </div>
-      <button class="btn-solid" onclick="addProduct()">GUARDAR PRODUCTO</button>
-      <h3 style="margin:20px 0 10px 0;">HISTORIAL DE ÓRDENES AUTÓNOMAS</h3>
-      <div id="ordersHistory"></div>
+      <p style="font-size:12px; font-weight:800; margin-bottom:6px;">INVENTARIO ACTIVO</p>
+      <div id="admin-list"></div>
     </div>
   </div>
 </div>
 
 <script>
-  const RATES = { USD: 1, EUR: 0.92, COP: 4200 };
-  const SYMBOLS = { USD: "USD $", EUR: "EUR €", COP: "COP $" };
-
+  const RATES = { COP: 1, EUR: 0.00022, USD: 0.00024 };
+  const SYMBOLS = { COP: "$", EUR: "€", USD: "$" };
   const DEFAULT_PRODUCTS = [
-    { sku: "CMD-MOD-01", cat: "MODA Y SASTRERÍA", name: "Gabardina Estructural Berlín", usd: 110, inv: true },
-    { sku: "CMD-MOD-02", cat: "MODA Y SASTRERÍA", name: "Camisa Poplín Corte Recto", usd: 42, inv: false },
-    { sku: "CMD-MOD-03", cat: "MODA Y SASTRERÍA", name: "Pantalón Sastre Minimal", usd: 58, inv: true },
-    { sku: "CMD-MOD-04", cat: "MODA Y SASTRERÍA", name: "Calzado Urbano Monocromo", usd: 85, inv: false },
-    { sku: "CMD-JOY-01", cat: "JOYERÍA MINIMALISTA", name: "Anillo Sello Acero Quirúrgico", usd: 28, inv: false },
-    { sku: "CMD-JOY-02", cat: "JOYERÍA MINIMALISTA", name: "Brazalete Rígido Geométrico", usd: 34, inv: true },
-    { sku: "CMD-JOY-03", cat: "JOYERÍA MINIMALISTA", name: "Cadena Eslabón Fino 96", usd: 30, inv: false },
-    { sku: "CMD-REL-01", cat: "RELOJERÍA", name: "Cronógrafo Bauhaus Esfera Blanca", usd: 145, inv: true },
-    { sku: "CMD-REL-02", cat: "RELOJERÍA", name: "Reloj Ultra-Slim Pulso Negro", usd: 125, inv: false },
-    { sku: "CMD-REL-03", cat: "RELOJERÍA", name: "Edición Limitada 1996 Automático", usd: 210, inv: true },
-    { sku: "CMD-DEP-01", cat: "LÍNEA DEPORTIVA", name: "Conjunto Técnico Compresión", usd: 64, inv: false },
-    { sku: "CMD-DEP-02", cat: "LÍNEA DEPORTIVA", name: "Chaqueta Cortavientos Monocromo", usd: 72, inv: true },
-    { sku: "CMD-DEP-03", cat: "LÍNEA DEPORTIVA", name: "Camiseta Dry-Tech Minimal", usd: 26, inv: false }
+    { id: 1, cat: "SASTRERÍA", name: "Gabardina Estructural Bauhaus", spec: "Algodón pesado 340g • Negro puro • Tallas S-XL", priceCOP: 320000 },
+    { id: 2, cat: "SASTRERÍA", name: "Camisa Arquitectónica Popelina", spec: "100% Algodón peinado 180g • Corte recto", priceCOP: 145000 },
+    { id: 3, cat: "JOYERÍA", name: "Anillo Sello Monolito 925", spec: "Plata ley 925 cepillada • Acabado mate", priceCOP: 210000 },
+    { id: 4, cat: "RELOJERÍA", name: "Cronógrafo Minimalista Múnich", spec: "Acero quirúrgico 316L • Cristal zafiro • Cuarzo suizo", priceCOP: 580000 },
+    { id: 5, cat: "DEPORTIVA", name: "Conjunto Técnico Compresión 96", spec: "Poliamida reciclada alta densidad • Secado rápido", priceCOP: 190000 }
   ];
 
   let products = JSON.parse(localStorage.getItem("cmd_products")) || DEFAULT_PRODUCTS;
   let cart = JSON.parse(localStorage.getItem("cmd_cart")) || [];
-  let orders = JSON.parse(localStorage.getItem("cmd_orders")) || [];
+  let currentFilter = "TODO";
+  let isAdmin = false;
 
-  function formatMoney(usdAmount) {
-    const curr = document.getElementById("currencySelect").value;
-    const val = usdAmount * RATES[curr];
-    return SYMBOLS[curr] + (curr === "COP" ? Math.round(val).toLocaleString("es-CO") : val.toFixed(2));
+  function formatMoney(cop) {
+    const curr = document.getElementById("currency").value;
+    const val = cop * RATES[curr];
+    return curr === "COP"
+      ? `${SYMBOLS[curr]}${Math.round(val).toLocaleString("es-CO")} COP`
+      : `${SYMBOLS[curr]}${val.toFixed(2)} ${curr}`;
   }
 
-  function renderCatalog() {
-    const container = document.getElementById("catalogContainer");
-    const categories = ["MODA Y SASTRERÍA", "JOYERÍA MINIMALISTA", "RELOJERÍA", "LÍNEA DEPORTIVA"];
-    container.innerHTML = "";
+  function filterCat(cat, btn) {
+    currentFilter = cat;
+    document.querySelectorAll(".filters button").forEach(b => b.classList.remove("primary"));
+    btn.classList.add("primary");
+    render();
+  }
 
-    categories.forEach(cat => {
-      const items = products.filter(p => p.cat === cat);
-      if (!items.length) return;
-      const section = document.createElement("section");
-      section.className = "row-section";
-        
+  function render() {
+    const list = currentFilter === "TODO" ? products : products.filter(p => p.cat === currentFilter);
+    document.getElementById("catalog").innerHTML = list.map(p => `
+      <div class="card">
+        <div>
+          <div class="cat">${p.cat}</div>
+          <div class="title">${p.name}</div>
+          <div class="spec">${p.spec}</div>
+        </div>
+        <div>
+          <div class="price">${formatMoney(p.priceCOP)} / ud</div>
+          <div class="buy-row">
+            <input type="number" id="qty-${p.id}" value="10" min="1" />
+            <button class="primary" style="flex:1;" onclick="addToCart(${p.id})">AÑADIR</button>
+          </div>
+        </div>
+      </div>
+    `).join("");
+    updateCartBadge();
+  }
+
+  function addToCart(id) {
+    const qty = parseInt(document.getElementById(`qty-${id}`).value) || 1;
+    const existing = cart.find(i => i.id === id);
+    if (existing) existing.qty += qty;
+    else cart.push({ id, qty });
+    localStorage.setItem("cmd_cart", JSON.stringify(cart));
+    updateCartBadge();
+  }
+
+  function updateCartBadge() {
+    const totalQty = cart.reduce((s, i) => s + i.qty, 0);
+    document.getElementById("cart-count").innerText = totalQty;
+  }
+
+  function getDiscount(qty) {
+    if (qty >= 50) return 0.25;
+    if (qty >= 25) return 0.18;
+    if (qty >= 10) return 0.10;
+    return 0;
+  }
+
+  function openCart() {
+  
