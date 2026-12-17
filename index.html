@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRAFT MODA DEUTSCH 1996 | B2B Autonomous Platform</title>
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --fg: #000000;
+      --border: #000000;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+    body { background: var(--bg); color: var(--fg); line-height: 1.4; }
+    
+    header {
+      position: sticky; top: 0; z-index: 100;
+      background: #FFFFFF; border-bottom: 1.5px solid #000000;
+      padding: 14px 20px; display: flex; flex-wrap: wrap;
+      justify-content: space-between; align-items: center; gap: 10px;
+    }
+    .brand { font-weight: 900; letter-spacing: 2px; font-size: 1.05rem; text-transform: uppercase; }
+    .controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    select, button, input {
+      background: #FFFFFF; color: #000000; border: 1.5px solid #000000;
+      padding: 7px 12px; font-size: 0.85rem; font-weight: 700; cursor: pointer;
+    }
+    button:hover { background: #000000; color: #FFFFFF; }
+    .btn-solid { background: #000000; color: #FFFFFF; }
+    .btn-solid:hover { background: #FFFFFF; color: #000000; }
+
+    .hero {
+      border-bottom: 1.5px solid #000000;
+      padding: 48px 20px; display: flex; flex-direction: column; gap: 14px;
+    }
+    .hero-tag { font-size: 0.75rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; border: 1px solid #000; width: fit-content; padding: 3px 8px; }
+    .hero h1 { font-size: 2rem; font-weight: 900; letter-spacing: -0.5px; max-width: 700px; text-transform: uppercase; }
+    .hero p { max-width: 620px; font-size: 0.95rem; }
+    .discount-bar { font-size: 0.8rem; font-weight: 700; padding-top: 8px; }
+
+    main { padding: 24px 0 60px 0; }
+    .row-section { margin-bottom: 34px; }
+    .row-title {
+      font-size: 1rem; font-weight: 900; letter-spacing: 1.5px;
+      text-transform: uppercase; padding: 0 20px 12px 20px;
+    }
+    .carousel {
+      display: flex; gap: 14px; overflow-x: auto;
+      padding: 0 20px 12px 20px; scroll-snap-type: x mandatory;
+    }
+    .carousel::-webkit-scrollbar { height: 6px; }
+    .carousel::-webkit-scrollbar-thumb { background: #000000; }
+    .card {
+      flex: 0 0 250px; scroll-snap-align: start;
+      border: 1.5px solid #000000; background: #FFFFFF;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .card-visual {
+      height: 150px; border-bottom: 1.5px solid #000000;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 900; font-size: 0.85rem; letter-spacing: 2px;
+      text-transform: uppercase; text-align: center; padding: 12px;
+    }
+    .card-visual.inverted { background: #000000; color: #FFFFFF; }
+    .card-body { padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+    .card-sku { font-size: 0.7rem; font-weight: 700; letter-spacing: 1px; }
+    .card-name { font-size: 0.95rem; font-weight: 800; }
+    .card-price { font-size: 1rem; font-weight: 900; }
+    .card-actions { display: flex; gap: 6px; margin-top: 6px; }
+    .card-actions input { width: 65px; text-align: center; }
+    .card-actions button { flex: 1; }
+
+    .modal {
+      display: none; position: fixed; inset: 0; background: rgba(255,255,255,0.96);
+      z-index: 200; padding: 20px; overflow-y: auto;
+    }
+    .modal.active { display: block; }
+    .modal-box {
+      max-width: 680px; margin: 20px auto; border: 2px solid #000000;
+      background: #FFFFFF; padding: 24px;
+    }
+    .modal-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #000; padding-bottom: 12px; margin-bottom: 16px; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.85rem; }
+    th, td { border: 1px solid #000000; padding: 8px; text-align: left; }
+    .receipt { border: 1.5px dashed #000000; padding: 16px; margin-top: 16px; background: #FFFFFF; }
+    .admin-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+    @media (max-width: 600px) { .admin-grid { grid-template-columns: 1fr; } .hero h1 { font-size: 1.5rem; } }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">CRAFT MODA DEUTSCH 1996</div>
+  <div class="controls">
+    <select id="currencySelect" onchange="renderCatalog()">
+      <option value="COP">COP ($)</option>
+      <option value="EUR">EUR (€)</option>
+      <option value="USD">USD ($)</option>
+    </select>
+    <button onclick="openCart()">ORDEN B2B (<span id="cartCount">0</span>)</button>
+    <button onclick="openAdmin()">ADMIN</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-tag">OFICIO Y MAESTRÍA DE LA MODA ALEMANA • B2B AUTÓNOMO</div>
+  <h1>Colección Mayorista Minimalista</h1>
+  <p>Sastrería europea, joyería escultórica, relojería de precisión y línea deportiva funcional. Operación 100% automatizada sin intermediarios desde Medellín y el Eje Cafetero hacia Europa y el mundo.</p>
+  <div class="discount-bar">ESCALA MAYORISTA AUTOMÁTICA: 10+ uds (-10%) • 25+ uds (-18%) • 50+ uds (-25%)</div>
+</section>
+
+<main id="catalogContainer"></main>
+
+<div id="cartModal" class="modal">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2>ORDEN MAYORISTA B2B</h2>
+      <button onclick="closeModals()">CERRAR [X]</button>
+    </div>
+    <div id="cartContent"></div>
+    <div style="margin-top:14px; display:flex; flex-direction:column; gap:8px;">
+      <input type="text" id="clientName" placeholder="Nombre Empresa / Comprador B2B" />
+      <input type="text" id="clientCity" placeholder="Ciudad / País de Destino (Ej: Medellín, Berlín...)" />
+      <button class="btn-solid" onclick="generateOrder()">GENERAR ORDEN Y COMPROBANTE AUTOMÁTICO</button>
+    </div>
+    <div id="receiptArea"></div>
+  </div>
+</div>
+
+<div id="adminModal" class="modal">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2>PANEL PROPIETARIO • CMD 1996</h2>
+      <button onclick="closeModals()">CERRAR [X]</button>
+    </div>
+    <div id="adminLogin">
+      <p style="margin-bottom:10px; font-weight:700;">Ingrese PIN de acceso:</p>
+      <div style="display:flex; gap:8px;">
+        <input type="password" id="pinInput" placeholder="PIN" />
+        <button class="btn-solid" onclick="checkPin()">ENTRAR</button>
+      </div>
+    </div>
+    <div id="adminPanel" style="display:none;">
+      <h3 style="margin-bottom:10px;">AGREGAR NUEVO PRODUCTO AL CATÁLOGO</h3>
+      <div class="admin-grid">
+        <input type="text" id="newSku" placeholder="SKU (Ej: CMD-JOY-04)" />
+        <input type="text" id="newName" placeholder="Nombre del Producto" />
+        <select id="newCat">
+          <option value="MODA Y SASTRERÍA">MODA Y SASTRERÍA</option>
+          <option value="JOYERÍA MINIMALISTA">JOYERÍA MINIMALISTA</option>
+          <option value="RELOJERÍA">RELOJERÍA</option>
+          <option value="LÍNEA DEPORTIVA">LÍNEA DEPORTIVA</option>
+        </select>
+        <input type="number" id="newPrice" placeholder="Precio Base USD (Ej: 45)" />
+      </div>
+      <button class="btn-solid" onclick="addProduct()">GUARDAR PRODUCTO</button>
+      <h3 style="margin:20px 0 10px 0;">HISTORIAL DE ÓRDENES AUTÓNOMAS</h3>
+      <div id="ordersHistory"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const RATES = { USD: 1, EUR: 0.92, COP: 4200 };
+  const SYMBOLS = { USD: "USD $", EUR: "EUR €", COP: "COP $" };
+
+  const DEFAULT_PRODUCTS = [
+    { sku: "CMD-MOD-01", cat: "MODA Y SASTRERÍA", name: "Gabardina Estructural Berlín", usd: 110, inv: true },
+    { sku: "CMD-MOD-02", cat: "MODA Y SASTRERÍA", name: "Camisa Poplín Corte Recto", usd: 42, inv: false },
+    { sku: "CMD-MOD-03", cat: "MODA Y SASTRERÍA", name: "Pantalón Sastre Minimal", usd: 58, inv: true },
+    { sku: "CMD-MOD-04", cat: "MODA Y SASTRERÍA", name: "Calzado Urbano Monocromo", usd: 85, inv: false },
+    { sku: "CMD-JOY-01", cat: "JOYERÍA MINIMALISTA", name: "Anillo Sello Acero Quirúrgico", usd: 28, inv: false },
+    { sku: "CMD-JOY-02", cat: "JOYERÍA MINIMALISTA", name: "Brazalete Rígido Geométrico", usd: 34, inv: true },
+    { sku: "CMD-JOY-03", cat: "JOYERÍA MINIMALISTA", name: "Cadena Eslabón Fino 96", usd: 30, inv: false },
+    { sku: "CMD-REL-01", cat: "RELOJERÍA", name: "Cronógrafo Bauhaus Esfera Blanca", usd: 145, inv: true },
+    { sku: "CMD-REL-02", cat: "RELOJERÍA", name: "Reloj Ultra-Slim Pulso Negro", usd: 125, inv: false },
+    { sku: "CMD-REL-03", cat: "RELOJERÍA", name: "Edición Limitada 1996 Automático", usd: 210, inv: true },
+    { sku: "CMD-DEP-01", cat: "LÍNEA DEPORTIVA", name: "Conjunto Técnico Compresión", usd: 64, inv: false },
+    { sku: "CMD-DEP-02", cat: "LÍNEA DEPORTIVA", name: "Chaqueta Cortavientos Monocromo", usd: 72, inv: true },
+    { sku: "CMD-DEP-03", cat: "LÍNEA DEPORTIVA", name: "Camiseta Dry-Tech Minimal", usd: 26, inv: false }
+  ];
+
+  let products = JSON.parse(localStorage.getItem("cmd_products")) || DEFAULT_PRODUCTS;
+  let cart = JSON.parse(localStorage.getItem("cmd_cart")) || [];
+  let orders = JSON.parse(localStorage.getItem("cmd_orders")) || [];
+
+  function formatMoney(usdAmount) {
+    const curr = document.getElementById("currencySelect").value;
+    const val = usdAmount * RATES[curr];
+    return SYMBOLS[curr] + (curr === "COP" ? Math.round(val).toLocaleString("es-CO") : val.toFixed(2));
+  }
+
+  function renderCatalog() {
+    const container = document.getElementById("catalogContainer");
+    const categories = ["MODA Y SASTRERÍA", "JOYERÍA MINIMALISTA", "RELOJERÍA", "LÍNEA DEPORTIVA"];
+    container.innerHTML = "";
+
+    categories.forEach(cat => {
+      const items = products.filter(p => p.cat === cat);
+      if (!items.length) return;
+      const section = document.createElement("section");
+      section.className = "row-section";
+        
